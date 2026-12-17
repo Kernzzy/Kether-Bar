@@ -65,12 +65,12 @@ Open `config.yaml` and set these before restarting:
 | Setting | Section | Action |
 |---|---|---|
 | `api_key` | `widgets.weather` | Paste your WeatherAPI key |
-| `location` | `widgets.weather` | Set your location, e.g. `USA Los Angeles 90006` or just a city |
-| Browser button | `widgets.apps` | Point it to your browser's `.exe` |
+| `location` | `widgets.weather` | Defaults to `USA Los Angeles 90006`; set your own location or just a city |
+| Browser button | `widgets.apps` | Defaults to Microsoft Edge; point it to your browser's `.exe` |
 | App buttons | `widgets.apps` | Edit or remove File, Code, Terminal and Notepad |
-| Optional widgets | `bars.status-bar.widgets` | Uncomment `active_window`, `settings` (Control Center icon) or `notifications` to show them |
+| Bar widgets | `bars.status-bar.widgets` | `active_window`, `settings` (Control Center icon) and `notifications` are on; remove any you do not want |
 
-Without a key and location the weather widget stays empty. Everything else works out of the box. Komorebi settings at the top of the file are ignored unless you use komorebi.
+Without a key the weather widget stays empty. Everything else works out of the box. Komorebi settings at the top of the file are ignored unless you use komorebi.
 
 ---
 

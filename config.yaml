@@ -33,7 +33,7 @@ bars:
       left:
         [
           "home",
-          #"active_window",
+          "active_window",
           "apps"
         ]
       center: [
@@ -50,8 +50,8 @@ bars:
           "wifi",
           "bluetooth",
           "battery",
-          #"notifications",
-          #"settings",
+          "notifications",
+          "settings",
           #"traffic",
           "weather",
           "clock",
@@ -173,7 +173,7 @@ widgets:
       api_key: '' # REQUIRED: paste your free key from https://www.weatherapi.com/
       update_interval: 600 # Seconds, minimum 600
       hide_decimal: true
-      location: '' # REQUIRED: set your location, e.g. "USA Los Angeles 90006" (COUNTRY CITY ZIP_CODE) or just a city
+      location: 'USA Los Angeles 90006' # Example location: replace with yours (COUNTRY CITY ZIP_CODE) or just a city
       icons:
         sunnyDay: "\ue30d"
         clearNight: "\ue32b"
@@ -296,7 +296,7 @@ widgets:
         - {icon: "Code", launch: "code"}
         - {icon: "Terminal", launch: "wt"}
         - {icon: "Notepad", launch: "notepad"}
-        - {icon: "Browser", launch: "C:\\Program Files\\Zen Browser\\zen.exe"} # Change to your browser's .exe path (or e.g. "msedge", "chrome")
+        - {icon: "Browser", launch: "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"} # Default: Microsoft Edge. Replace with your browser's .exe path
   battery:
     type: "yasb.battery.BatteryWidget"
     options:

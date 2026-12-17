@@ -1313,7 +1313,7 @@ QToolTip {
 }
 
 .battery-widget .icon      { font-size: 32px; }
-.notification-widget .icon { font-size: 24px; }
+.notification-widget .icon { font-size: 22px; }
 
 /* Control Center icon */
 .settings-widget .icon,

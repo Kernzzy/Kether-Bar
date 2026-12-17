@@ -170,10 +170,10 @@ widgets:
       tooltip: false
       label: "<span>{icon}</span> {temp}"
       label_alt: "{location}: Min {min_temp}, Max {max_temp}, Humidity {humidity}"
-      api_key: '' # REQUIRED: paste your free key from https://www.weatherapi.com/
+      api_key: 'YOUR_API_KEY' # REQUIRED: replace with your free key from https://www.weatherapi.com/
       update_interval: 600 # Seconds, minimum 600
       hide_decimal: true
-      location: 'USA Los Angeles 90006' # Example location: replace with yours (COUNTRY CITY ZIP_CODE) or just a city
+      location: 'COUNTRY_CITY_ZIPCODE' # REQUIRED: replace with your location, format "COUNTRY CITY ZIP_CODE" or just a city
       icons:
         sunnyDay: "\ue30d"
         clearNight: "\ue32b"

@@ -1322,3 +1322,20 @@ QToolTip {
     font-weight: 400;
     font-size: 26px;
 }
+
+/* ==========================================================
+   Tighter screen edges (home on the left, clock on the right)
+   ========================================================== */
+.yasb-bar { padding: 0 6px; }
+
+.widget.home-widget {
+    margin-left: 0;
+    padding-left: 0;
+}
+.home-widget .label { padding-left: 0; }
+
+.widget.clock-widget {
+    margin-right: 0;
+    padding-right: 0;
+}
+.clock-widget .label { padding-right: 0; }

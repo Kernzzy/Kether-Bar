@@ -1289,3 +1289,36 @@ QToolTip {
     background-color: transparent;
     border: none;
 }
+
+/* ==========================================================
+   ICON GLYPHS - MacBarIcons set
+   Needs the "MacBarIcons" (fonts/MacBarIcons.ttf) and "JetBrainsMono NFP" fonts.
+   MacBarIcons draws battery, notifications and Control Center; Wi-Fi and
+   Bluetooth keep Nerd Font glyphs so strength and connection state still show.
+   Sizes are scaled for the 25px bar; tweak font-size / margin-top
+   below to nudge an icon.
+   ========================================================== */
+
+.home-widget .icon,
+.home-widget .label {
+    font-family: "JetBrainsMono NFP", "Segoe Fluent Icons", sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+}
+
+.battery-widget .icon,
+.notification-widget .icon {
+    font-family: "MacBarIcons", "JetBrainsMono NFP", sans-serif;
+    font-weight: 400;
+}
+
+.battery-widget .icon      { font-size: 32px; }
+.notification-widget .icon { font-size: 24px; }
+
+/* Control Center icon */
+.settings-widget .icon,
+.settings-widget .label {
+    font-family: "MacBarIcons", "JetBrainsMono NFP", sans-serif;
+    font-weight: 400;
+    font-size: 26px;
+}

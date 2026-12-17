@@ -33,7 +33,7 @@ bars:
       left:
         [
           "home",
-          "active_window",
+          #"active_window",
           "apps"
         ]
       center: [
@@ -50,11 +50,11 @@ bars:
           "wifi",
           "bluetooth",
           "battery",
+          #"notifications",
+          #"settings",
           #"traffic",
           "weather",
           "clock",
-          #"settings",
-          #"notifications",
           #"power_menu"
         ]
 widgets:
@@ -170,10 +170,10 @@ widgets:
       tooltip: false
       label: "<span>{icon}</span> {temp}"
       label_alt: "{location}: Min {min_temp}, Max {max_temp}, Humidity {humidity}"
-      api_key: 'YOUR_WEATHERAPI_KEY' # REQUIRED: paste your free key from https://www.weatherapi.com/
+      api_key: '' # REQUIRED: paste your free key from https://www.weatherapi.com/
       update_interval: 600 # Seconds, minimum 600
       hide_decimal: true
-      location: 'YOUR_CITY' # REQUIRED: set your location, e.g. "USA Los Angeles 90006" (COUNTRY CITY ZIP_CODE) or just a city
+      location: '' # REQUIRED: set your location, e.g. "USA Los Angeles 90006" (COUNTRY CITY ZIP_CODE) or just a city
       icons:
         sunnyDay: "\ue30d"
         clearNight: "\ue32b"
@@ -246,11 +246,15 @@ widgets:
         hibernate: ["\uf28e", "Hibernate"]
         cancel: ["\udb81\udf3a", "Cancel"]
   settings:
-    type: "yasb.applications.ApplicationsWidget"
+    type: "yasb.custom.CustomWidget"
     options:
-      label: "{data}"
-      app_list:
-        - {icon: "\ue690", launch: "quick_settings"}
+      label: "\uE000"
+      label_alt: "\uE000"
+      class_name: "settings-widget"
+      callbacks:
+        on_left: "exec quick_settings"
+        on_middle: "do_nothing"
+        on_right: "do_nothing"
   win_button:
     type: "yasb.custom.CustomWidget"
     options:
@@ -271,7 +275,7 @@ widgets:
   home:
     type: "yasb.home.HomeWidget"
     options:
-      label: "\ue8e5"
+      label: "\U000F0372"
       menu_list:
         - { title: "Control Panel", path: "~\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\Control Panel.lnk" }
         - { title: "User Home", path: "~" }
@@ -312,12 +316,12 @@ widgets:
         high: 80
         full: 100
       status_icons:
-        icon_charging: "\uf0e7"
-        icon_critical: "\uf244"
-        icon_low: "\uf243"
-        icon_medium: "\uf242"
-        icon_high: "\uf241"
-        icon_full: "\uf240"
+        icon_charging: "\uE015"
+        icon_critical: "\uE010"
+        icon_low: "\uE011"
+        icon_medium: "\uE012"
+        icon_high: "\uE013"
+        icon_full: "\uE014"
       callbacks:
         on_left: "do_nothing"
         on_middle: "do_nothing"
@@ -366,7 +370,7 @@ widgets:
   notifications:
     type: "yasb.notifications.NotificationsWidget"
     options:
-      label: "<span>\udb80\udd78</span>"
+      label: "<span>\uE004</span>"
       hide_empty: true
       tooltip: false
       callbacks:

@@ -27,6 +27,7 @@ Minimal. Translucent. Native.
 
 - **Glass material.** Blurred, translucent bar and popups that share one consistent look.
 - **Sonoma typography.** SF Pro Rounded throughout, with Fluent and Nerd Font icons.
+- **Mac-style icons.** Battery, home, notification and Control Center icons come from the bundled MacBarIcons font. Wi-Fi shows signal strength and Bluetooth shows on, connected and off.
 - **Compact media control.** One button on the bar; the full player lives in a popup.
 - **Quick Launch.** Search apps, files and the web with `Alt + Space`.
 - **Everyday widgets.** Home menu, app launcher, system tray, weather, battery, Wi-Fi, Bluetooth, microphone and clock with calendar.
@@ -39,7 +40,7 @@ Minimal. Translucent. Native.
 |---|---|
 | OS | Windows 11 |
 | Bar | Latest [YASB](https://yasb.dev) |
-| Fonts | SF Pro Rounded and JetBrainsMono Nerd Font (`JetBrainsMono NFP`) |
+| Fonts | SF Pro Rounded, JetBrainsMono Nerd Font (`JetBrainsMono NFP`) and `MacBarIcons` (included in [`fonts/`](fonts/MacBarIcons.ttf)) |
 | Icons | Segoe Fluent Icons (included with Windows 11) |
 | Weather | A free [WeatherAPI](https://www.weatherapi.com/) key |
 
@@ -47,10 +48,13 @@ Minimal. Translucent. Native.
 
 ## Install
 
-1. Install YASB and the fonts above.
-2. Replace your YASB `config.yaml` and `styles.css` with the files from this repository.
-3. Personalize the config (see below).
-4. Restart YASB from the tray icon.
+1. Install YASB.
+2. Install the fonts: SF Pro Rounded, JetBrainsMono Nerd Font, and `fonts/MacBarIcons.ttf` from this repository (right-click the file, then **Install**; choose **Install for all users** if YASB does not pick it up).
+3. Replace your YASB `config.yaml` and `styles.css` with the files from this repository.
+4. Personalize the config (see below).
+5. Restart YASB from the tray icon.
+
+Without MacBarIcons the battery, notification and Control Center icons show as blank boxes.
 
 ---
 
@@ -64,6 +68,7 @@ Open `config.yaml` and set these before restarting:
 | `location` | `widgets.weather` | Set your location, e.g. `USA Los Angeles 90006` or just a city |
 | Browser button | `widgets.apps` | Point it to your browser's `.exe` |
 | App buttons | `widgets.apps` | Edit or remove File, Code, Terminal and Notepad |
+| Optional widgets | `bars.status-bar.widgets` | Uncomment `active_window`, `settings` (Control Center icon) or `notifications` to show them |
 
 Without a key and location the weather widget stays empty. Everything else works out of the box. Komorebi settings at the top of the file are ignored unless you use komorebi.
 
